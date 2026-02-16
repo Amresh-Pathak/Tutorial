@@ -1,0 +1,49 @@
+
+> medicare-plus@0.0.0 lint
+> eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0
+
+
+C:\Users\amres\OneDrive\Desktop\Tutorial\src\components\features\ProductCard.jsx
+  1:8  error  'React' is defined but never used  no-unused-vars
+
+C:\Users\amres\OneDrive\Desktop\Tutorial\src\components\layout\Navbar.jsx
+  3:24  error  'User' is defined but never used         no-unused-vars
+  3:47  error  'ChevronDown' is defined but never used  no-unused-vars
+
+C:\Users\amres\OneDrive\Desktop\Tutorial\src\components\ui\Button.jsx
+  1:8  error  'React' is defined but never used  no-unused-vars
+
+C:\Users\amres\OneDrive\Desktop\Tutorial\src\components\ui\Input.jsx
+  1:8  error  'React' is defined but never used  no-unused-vars
+
+C:\Users\amres\OneDrive\Desktop\Tutorial\src\components\ui\Toast.jsx
+  1:8  error  'React' is defined but never used  no-unused-vars
+
+C:\Users\amres\OneDrive\Desktop\Tutorial\src\context\AuthContext.jsx
+  1:47  error    'useEffect' is defined but never used                                                                                           no-unused-vars
+  5:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\amres\OneDrive\Desktop\Tutorial\src\context\CartContext.jsx
+  5:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\amres\OneDrive\Desktop\Tutorial\src\context\ToastContext.jsx
+  5:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\amres\OneDrive\Desktop\Tutorial\src\pages\Cart.jsx
+   47:88   error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  133:129  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\amres\OneDrive\Desktop\Tutorial\src\pages\Home.jsx
+  112:33   error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  112:151  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+
+C:\Users\amres\OneDrive\Desktop\Tutorial\src\pages\Login.jsx
+  3:10  error  'Mail' is defined but never used  no-unused-vars
+  3:16  error  'Lock' is defined but never used  no-unused-vars
+
+C:\Users\amres\OneDrive\Desktop\Tutorial\src\pages\Shop.jsx
+  3:18  error  'ChevronDown' is defined but never used  no-unused-vars
+  3:31  error  'Check' is defined but never used        no-unused-vars
+
+✖ 18 problems (15 errors, 3 warnings)
+

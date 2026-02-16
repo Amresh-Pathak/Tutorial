@@ -1,0 +1,19 @@
+
+> medicare-plus@0.0.0 lint
+> eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0
+
+
+C:\Users\amres\OneDrive\Desktop\Tutorial\src\context\AuthContext.jsx
+  5:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\amres\OneDrive\Desktop\Tutorial\src\context\CartContext.jsx
+  5:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\amres\OneDrive\Desktop\Tutorial\src\context\ToastContext.jsx
+  5:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\amres\OneDrive\Desktop\Tutorial\src\pages\Cart.jsx
+  47:88  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+✖ 4 problems (1 error, 3 warnings)
+
